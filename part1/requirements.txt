@@ -1,0 +1,12 @@
+numpy
+scipy
+matplotlib
+pandas
+openpyxl
+nibabel
+mne
+k-wave-python
+scikit-learn
+torch
+cadquery
+pytest

@@ -1,0 +1,19 @@
+id,subsystem,item,qty,unit_cost_usd,low_usd,point_usd,high_usd,basis
+1,Therapy array,594-element 500 kHz PZT shell (10 mm elements + matching + backing) in carbon frame,1,,150000,180000,250000,"Custom build. ~$150/element incl. matching and backing, plus frame and integration. Academic histotripsy helmets (e.g. Univ. Michigan) were built in-house in this range"
+2,Skull mapping,2 MHz PVDF-TrFE film on every element face + patterned electrodes + flex,1,,25000,35000,45000,"Film, electroding, 594-channel flex interconnect"
+3,Therapy drive,768-channel kilovolt half-bridge pulsers (custom boards),768,155,90000,120000,180000,~$120/channel parts and boards + FPGA timing ($15k) + HV supplies ($15k). Replaces v3.1's Verasonics-class therapy channels
+4,Imaging,256-channel research ultrasound system (Verasonics Vantage 256 class),1,,180000,220000,260000,"Shared: fUSI probes (one at a time, 128+128 RCA) and the PVDF film through the mux"
+5,Imaging,384:128 receive multiplexer modules for the PVDF film,2,6000,10000,12000,16000,HV-protected analog mux boards
+6,fUSI,"Dual-frequency fUSI probe: 1.2 MHz RCA (64+64, 0.5 mm) stacked with 2 MHz RCA (85+85, 0.375 mm); 32 x 32 mm",2,55000,80000,110000,140000,Custom stacked RCA from a transducer house; bands switched by relay (one band per probe at a time)
+7,Neuromodulation,4-channel isolated TI / tACS / tDCS current source + 25-pad switch matrix,1,,20000,30000,45000,"1-5 kHz carriers, 2 mA per channel limit, isolated; switch matrix routes 4 channels to any of 25 pads"
+8,Neuromodulation,"Stimulation pads: 16 TI + 9 hybrid EEG/TI (carbon-rubber, housings, sponges)",25,125,2000,3000,4000,"Printed housings, carbon-rubber pads; hybrid pads also record EEG"
+9,EEG,64-channel active EEG amplifier + active Ag/AgCl electrodes + cap,1,,45000,55000,70000,actiCHamp-class system
+10,Positioning,XYZ positioner (+/-20 mm) on the support hub,1,,15000,25000,35000,Precision motorised stages
+11,Coupling,"Degassing, chiller, pumps, bladder, silicone skirt, sensors",1,,25000,35000,50000,As v3.1
+12,Navigation,Optical tracking: research motion-capture cameras (OptiTrack class) + marker spheres + trackers,1,,10000,15000,40000,v4.1b: swapped from an NDI Polaris-class camera (~$31k) to keep the total under $1M; high end assumes going back to Polaris
+13,Mechanical,"Carbon headband, ball-joint arms, printed housings, frame machining",1,,10000,15000,25000,Includes 3D-printed parts listed in stl_printable/
+14,Compute,GPU workstation for beamforming / fUSI / planning,1,,10000,15000,25000,Real-time aberration correction and Doppler
+15,Safety & calibration,"Hydrophone, scanning tank, thermocouples, interlocks",1,,20000,30000,45000,Needed to verify pressures before any use
+,,SUBTOTAL,,,692000,900000,1230000,
+,,Contingency 10%,,,69200,90000,123000,
+,,TOTAL,,,761200,990000,1353000,
